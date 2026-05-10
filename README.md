@@ -47,7 +47,7 @@ Observation:
 
 Network Findings
 C2 Communication
-http://45.77.102.12/update
+hxxtp[:]//45[.]77[.]102[.]12/update
 
 Behavior:
 - Repeated outbound connections every 5 minutes (beaconing)
@@ -74,8 +74,8 @@ Host-Based
 - `C:\Users\Public\update.exe`
 
 Network-Based
-- IP: `45.77.102.12`
-- URL: `http://45.77.102.12/update`
+- IP: `45[.]77[.]102[.]12`
+- URL: `hxxtp[:]//45[.]77[.]102[.]12/update`
 - Beaconing pattern (5-minute interval)
 
 Identity-Based
